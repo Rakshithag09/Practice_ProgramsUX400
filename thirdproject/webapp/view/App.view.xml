@@ -1,0 +1,45 @@
+<mvc:View 
+    controllerName="demo.third.thirdproject.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <App>
+        <Page title="Employee Details App">
+            <content>
+                <VBox class="sapUiSmallMargin" >
+                    <Label text="Employee Name"/>
+                    <Input 
+                        id="empName"
+                        placeholder="Enter Employee Name"/>
+                    <Label 
+                        text="Employee ID"
+                        class="sapUiSmallMarginTop"/>
+                    <Input 
+                        id="empId"
+                        placeholder="Enter Employee Id"/>
+                    <Label 
+                        text="Employee Age"
+                        class="sapUiSmallMarginTop"/>
+                    <Input 
+                        type="Number"
+                        placeholder="Enter Employee Age"/>
+
+                    <Label 
+                        text="Employee Address"
+                        class="sapUiSmallMarginTop"/>
+                    <TextArea 
+                        id="empAddress"
+                        placeholder="Enter Address"
+                        rows="4"/>
+                    <Button 
+                        text="Display"
+                        press="onDisplay"
+                        class="sapUiSmallMarginTop"/>
+                    <Text 
+                        id="resultText"
+                        class="sapUiSmallMarginTop"/>
+                </VBox>
+            </content>
+        </Page>
+    </App>
+</mvc:View>

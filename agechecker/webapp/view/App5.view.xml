@@ -1,0 +1,34 @@
+<!-- This view is connected to App5 controller -->
+<mvc:View
+    controllerName="demo.agechecker.agechecker.controller.App5"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <!-- VBox is a vertical layout container -->
+    <VBox class="sapUiSmallMargin" width="20rem">
+
+        <!-- Title displayed at the top -->
+        <Title 
+            text="Password Show/Hide Toggle" 
+            class="sapUiSmallMarginBottom" />
+
+        <!-- Input field for password -->
+        <!-- Value is bound to 'password' in model -->
+        <!-- Type is dynamic: Password (hidden) or Text (visible) -->
+        <Input
+            id="passwordInput"
+            value="{/password}"
+            type="{/inputType}"
+            placeholder="Enter password" />
+
+        <!-- Button used to toggle password visibility -->
+        <!-- Text changes dynamically (Show / Hide) -->
+        <!-- Press event calls controller function -->
+        <Button
+            text="{/buttonText}"
+            type="Emphasized"
+            press="onTogglePassword"
+            class="sapUiSmallMarginTop" />
+
+    </VBox>
+</mvc:View>

@@ -1,0 +1,37 @@
+<!-- This view is linked to App6 controller -->
+<mvc:View
+    controllerName="demo.agechecker.agechecker.controller.App6"
+    xmlns:core="sap.ui.core"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <!-- VBox is used for vertical layout -->
+    <VBox class="sapUiSmallMargin" width="20rem">
+
+        <!-- Title displayed above dropdown -->
+        <Title text="Static Dropdown (Select)" class="sapUiSmallMarginBottom"/>
+
+        <!-- Select control creates a dropdown -->
+        <!-- change event calls 'onSelectionChange' in controller -->
+        <Select
+            id="staticSelect"
+            change="onSelectionChange">
+
+            <!-- Items section contains dropdown options -->
+            <items>
+
+                <!-- Option 1 -->
+                <core:Item key="1" text="Option 1"/>
+
+                <!-- Option 2 -->
+                <core:Item key="2" text="Option 2"/>
+
+                <!-- Option 3 -->
+                <core:Item key="3" text="Option 3"/>
+
+            </items>
+
+        </Select>
+
+    </VBox>
+</mvc:View>
