@@ -1,0 +1,59 @@
+<mvc:View
+    controllerName="demo.calculator.calculatorapp.controller.App21"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <App>
+        <Page title="Login Page" class="sapUiContentPadding">
+            <content>
+
+                <VBox  class="sapUiSmallMargin" width="20rem">
+
+                    <!-- Username -->
+                    <Title text="Login" class="sapUiSmallMarginBottom"/>
+
+                    <Label text="User Name" />
+                    <Input
+                        id="nameInput21"
+                        value="{/name}"
+                        placeholder="Enter UserName" />
+
+                    <!-- Password -->
+                    <Label text="Password" class="sapUiSmallMarginTop"/>
+
+                    <HBox alignItems="Center" width="20rem">
+                        <Input
+                            id="passwordInput"
+                            value="{/password}"
+                            type="{/inputType}"
+                            placeholder="Enter password"
+                            width="20rem" />
+
+                        <Button
+                            icon="{= ${/inputType} === 'Password' ? 'sap-icon://show' : 'sap-icon://hide'}"
+                            press=".onTogglePassword"
+                            tooltip="Show/Hide Password" />
+                    </HBox>
+
+                    <!-- Login Button -->
+                    <Button
+                        text="Login"
+                        type="Emphasized"
+                        class="sapUiSmallMarginTop"
+                        press=".onLoginPress"/>
+
+                    <Button
+                        text="Cancel"
+                        type="Emphasized"
+                        class="sapUiSmallMarginTop"
+                        press=".onCancelPress"/>
+
+                
+
+                </VBox>
+
+            </content>
+        </Page>
+    </App>
+
+</mvc:View>

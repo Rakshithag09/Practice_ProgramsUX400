@@ -1,0 +1,85 @@
+<mvc:View
+    controllerName="demo.calculator.calculatorapp.controller.App20"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <App>
+        <Page title="Employee Form">
+            <content>
+
+                <VBox class="sapUiSmallMargin" width="20rem">
+
+                    <Title text="Registration form with validation" class="sapUiSmallMarginBottom"/>
+
+                    <!-- Name -->
+                    <Label text="Employee Name" class="sapUiSmallMarginTop"/>
+                    <Input
+                        id="nameInput4"
+                        value="{/name}"
+                        liveChange=".onLiveChange"
+                        placeholder="Enter name" />
+
+                    <!-- Surname -->
+                    <Label text="Employee SurName" class="sapUiSmallMarginTop"/>
+                    <Input
+                        id="nameInput5"
+                        value="{/surname}"
+                        liveChange=".onLiveChange"
+                        placeholder="Enter Surname" />
+
+                    <!-- Mobile -->
+                    <Label text="Mobile Number" class="sapUiSmallMarginTop"/>
+                    <Input
+                        id="numberInput1"
+                        value="{/number}"
+                        maxLength="10"
+                        liveChange=".onLiveChange"
+                        placeholder="Enter 10 digit mobile number" />
+
+                    <!-- Email -->
+                    <Label text="Email" class="sapUiSmallMarginTop"/>
+                    <Input
+                        id="emailInput3"
+                        value="{/email}"
+                        liveChange=".onLiveChange"
+                        placeholder="Enter email address" />
+
+                    <!-- Address -->
+                    <Label text="Address" class="sapUiSmallMarginTop"/>
+                    <TextArea
+                        id="addressInput"
+                        value="{/address}"
+                        rows="3"
+                        liveChange=".onLiveChange"
+                        placeholder="Enter full address"/>
+
+                    <!-- Gender -->
+                    <Label text="Gender" class="sapUiSmallMarginTop"/>
+                    <Select
+                        id="staticSelect1"
+                        change=".onSelectionChange">
+                        <items>
+                            <core:Item key="1" text="Male"/>
+                            <core:Item key="2" text="Female"/>
+                        </items>
+                    </Select>
+
+                    <!-- Country -->
+                    <Label text="Country" class="sapUiSmallMarginTop"/>
+                    <Select
+                        id="staticSelect2"
+                        change=".onSelectionChange">
+                        <items>
+                            <core:Item key="1" text="India"/>
+                            <core:Item key="2" text="USA"/>
+                        </items>
+                    </Select>
+
+                </VBox>
+
+            </content>
+        </Page>
+    </App>
+
+</mvc:View>

@@ -1,0 +1,25 @@
+<!-- This view is connected to App1 controller -->
+<mvc:View
+    controllerName="demo.calculator.calculatorapp.controller.App9"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <!-- VBox layout for vertical alignment -->
+    <VBox class="sapUiSmallMargin" width="20rem">
+
+        <!-- Title displayed at the top -->
+        <Title 
+            text="Email Validation" 
+            class="sapUiSmallMarginBottom"/>
+
+        <!-- Input field for entering email -->
+        <!-- value is bound to '/email' in JSON model -->
+        <!-- liveChange event calls controller function for validation -->
+        <Input
+            id="emailInput"
+            value="{/email}"
+            liveChange="onLiveChange"
+            placeholder="Enter email address" />
+
+    </VBox>
+</mvc:View>
